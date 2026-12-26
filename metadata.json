@@ -1,0 +1,6 @@
+{
+  "name": "Nana Quame Sports",
+  "description": "Shop quality football jerseys, boots, footballs and sports equipment from Nana Quame Sports in Ghana. Order conveniently through WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
